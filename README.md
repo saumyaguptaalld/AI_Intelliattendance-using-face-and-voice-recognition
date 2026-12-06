@@ -1,11 +1,19 @@
 # InteliAIattendance-using-face-and-voice-recognition
-InteliAIattendance is an AI-powered attendance management app built with Streamlit. It provides teacher and student portals, using face recognition on class photos and voice recognition on audio to help record attendance. Supabase stores user(student and teacher), subject, enrollment, and attendance data. The project also uses bcrypt for password hashing, dlib and scikit-learn for face processing, Resemblyzer and librosa for voice processing, and Segno for QR code sharing.
+InteliAIattendance is an AI-powered attendance management application built with Streamlit. It provides dedicated teacher and student portals, using face recognition on classroom photos and voice recognition on audio recordings to automate attendance tracking.
+The application uses facial and voice embeddings for biometric identification, with Linear SVC classification and cosine similarity. Supabase (PostgreSQL) manages student and teacher records, subjects, enrollments, and attendance data.
+# Technologies Used
+•	Programming: Python
+•	Frontend & Application Development: Streamlit, Flask
+•	Face Recognition: dlib, scikit-learn, Linear SVC
+•	Voice Recognition: Resemblyzer, librosa
+•	Database: Supabase (PostgreSQL)
+•	Security: bcrypt password hashing
+•	QR Code Generation: Segno
+•	Containerization: Docker, Docker Compose
 
-# Landing Page deployed with vercel:
-https://intelli-ai-attendance-landing-page.vercel.app/
-# Streamlit: 
-https://ai-inteli-attendance-main.streamlit.app/
-
+# Live Applications
+# Landing Page (Vercel): [https://intelli-ai-attendance-landing-page.vercel.app/](https://intelli-ai-attendance-landing-page.vercel.app/)
+# Attendance Application (Streamlit): [https://ai-inteli-attendance-main.streamlit.app/](https://ai-inteli-attendance-main.streamlit.app/)
 ## Screenshots
 
 ### Landing Page
@@ -15,3 +23,30 @@ https://ai-inteli-attendance-main.streamlit.app/
 ### Attendance App
 
 ![AI Attendance app](images/attendance-app.png)
+
+## Architecture
+The application consists of two separate services:
+•	Flask: Landing page and application navigation.
+•	Streamlit: Teacher and student portals, biometric identification, and attendance management.
+•	Supabase: Cloud-hosted PostgreSQL database accessed by the Streamlit application.
+# Docker Deployment
+The Flask and Streamlit applications are containerized separately using Docker and managed together using Docker Compose.
+# Docker Hub Images
+Both application images are maintained under a single Docker Hub repository with separate tags.
+# Docker Hub Repository:
+https://hub.docker.com/r/kritika000/intelligent_ai_attendance_system
+# Service	Image Tag
+Flask frontend	flask
+Streamlit application	streamlit
+# Run Locally Using Docker Compose
+Clone the repository:
+git clone https://github.com/saumyaguptaalld/AI_Intelliattendance-using-face-and-voice-recognition.git
+cd AI_Intelliattendance-using-face-and-voice-recognition
+Configure the required environment variables and credentials.
+Build and start both services:
+docker compose up --build -d
+# Access the applications:
+•	Flask landing page: http://localhost:5002
+•	Streamlit attendance application: http://localhost:8501
+Stop the services:
+docker compose down
