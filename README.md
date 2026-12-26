@@ -1,5 +1,8 @@
 # InteliAIattendance-using-face-and-voice-recognition
 InteliAIattendance is an AI-powered attendance management application built with Streamlit. It provides dedicated teacher and student portals, using face recognition on classroom photos and voice recognition on audio recordings to automate attendance tracking. The application uses facial and voice embeddings for biometric identification, with a Linear SVC classifier for face recognition and cosine similarity for voice recognition. The face recognition pipeline was independently evaluated using the Labeled Faces in the Wild (LFW) dataset, achieving **96.67% genuine-user recognition** and a **38% false acceptance rate for unknown individuals** at the existing production distance threshold of 0.60. Supabase (PostgreSQL) manages student and teacher records, subjects, enrollments, and attendance data.
+
+Containerized the Flask backend and Streamlit frontend as separate Docker services; optimized the Streamlit image using CPU-only PyTorch and dependency optimization, reducing image size from 10.5 GB to 4.12 GB (60.8%).
+
 # Technologies Used
 - **Programming:** Python
 - **Frontend & Application Development:** Streamlit, Flask
@@ -8,7 +11,7 @@ InteliAIattendance is an AI-powered attendance management application built with
 - **Database:** Supabase (PostgreSQL)
 - **Security:** bcrypt password hashing
 - **QR Code Generation:** Segno
-- **Containerization:** Docker, Docker Compose
+- **Deployment**: Docker, multi-container architecture, CPU-only PyTorch and image-size optimization.
 
 # Live Applications
 # Landing Page (Vercel): [https://intelli-ai-attendance-landing-page.vercel.app/](https://intelli-ai-attendance-landing-page.vercel.app/)
