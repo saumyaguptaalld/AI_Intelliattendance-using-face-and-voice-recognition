@@ -41,6 +41,14 @@ The face-recognition pipeline was independently evaluated using the Labeled Face
 | False rejection rate | 3.33% |
 | Unknown-person false acceptance rate | 19/50 (38%) |
 
+### Recognition Performance
+
+![Genuine Recognition Rate vs. Distance Threshold](Experiments/repeated_splits/genuine_recognition_vs_threshold.png)
+
+### False Acceptance Rate
+
+![False Acceptance Rate vs. Distance Threshold](Experiments/repeated_splits/false_acceptance_rate_vs_threshold.png)
+
 The evaluation uses one reference embedding per enrolled identity and a linear SVC classifier. It uses separate calibration and final-test images, but does not evaluate generalization to unseen identities.
 
 For the experimental methodology, reproducibility instructions, detailed results, and limitations, see:
