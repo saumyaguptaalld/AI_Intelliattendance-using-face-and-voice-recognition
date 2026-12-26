@@ -50,3 +50,21 @@ docker compose up --build -d
 •	Streamlit attendance application: http://localhost:8501
 Stop the services:
 docker compose down
+@'
+## Face Recognition Evaluation
+
+The face-recognition pipeline was independently evaluated using the Labeled Faces in the Wild (LFW) dataset.
+
+**Final-test results at the existing production distance threshold of 0.60:**
+
+| Metric | Result |
+|---|---:|
+| Genuine-user recognition | 58/60 (96.67%) |
+| False rejection rate | 3.33% |
+| Unknown-person false acceptance rate | 19/50 (38%) |
+
+The evaluation uses one reference embedding per enrolled identity and a linear SVC classifier. It uses separate calibration and final-test images, but does not evaluate generalization to unseen identities.
+
+For the experimental methodology, reproducibility instructions, detailed results, and limitations, see:
+
+[Independent Face Recognition Evaluation](Experiments/evaluation/README.md)
