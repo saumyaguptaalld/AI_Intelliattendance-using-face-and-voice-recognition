@@ -35,4 +35,5 @@ resemblyzer
 scikit-learn
 matplotlib
 
-pandas openpyxl
+pandas 
+openpyxl
