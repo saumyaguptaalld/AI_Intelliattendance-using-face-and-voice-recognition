@@ -1,30 +1,36 @@
-# Virtual environment
+# Virtual environments
 venv/
 .venv/
 env/
 
-.txt
 # Python cache
 __pycache__/
-*.pyc
-.DS_Store
 *.py[cod]
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Environment variables
+# Environment variables and secrets
 .env
+.streamlit/
 
-# VS Code
+# IDE
 .vscode/
 
 # OS files
 .DS_Store
 Thumbs.db
 
-.streamlit/
-
+# Build output
 dist/
 
-How_to.txt
+# Local notes
+how_to.txt
+issues.txt
+
+# Generated evaluation artifacts
+/Experiments/**/*.npz
+/Experiments/**/*.joblib
+
+backend_structure.txt
+run_command.txt

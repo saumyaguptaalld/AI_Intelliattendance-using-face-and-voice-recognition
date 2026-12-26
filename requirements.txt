@@ -29,3 +29,10 @@ st-copy
 #for voice pipeline
 librosa
 resemblyzer
+
+
+# for evaluation
+scikit-learn
+matplotlib
+
+pandas openpyxl
