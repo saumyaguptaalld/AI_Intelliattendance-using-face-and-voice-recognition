@@ -43,6 +43,14 @@ The face-recognition pipeline was independently evaluated using the Labeled Face
 | False rejection rate | 11.67% |
 | Unknown-person false acceptance rate | 0/50 (0%) |
 
+**Final-test results at the distance threshold of 0.60:**
+
+| Metric | Result |
+|---|---:|
+| Genuine-user recognition | 58/60 (96.7%) |
+| False rejection rate | 3.33% |
+| Unknown-person false acceptance rate | 19/50 (38%) |
+
 ### Recognition Performance
 
 ![Genuine Recognition Rate vs. Distance Threshold](Experiments/repeated_splits/genuine_recognition_vs_threshold.png)
