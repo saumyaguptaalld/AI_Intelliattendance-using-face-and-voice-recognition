@@ -1,5 +1,5 @@
 # InteliAIattendance-using-face-and-voice-recognition
-InteliAIattendance is an AI-powered attendance management application built with Streamlit. It provides dedicated teacher and student portals, using face recognition on classroom photos and voice recognition on audio recordings to automate attendance tracking. The application uses facial and voice embeddings for biometric identification, with a Linear SVC classifier for face recognition and cosine similarity for voice recognition. The face recognition pipeline was independently evaluated using the Labeled Faces in the Wild (LFW) dataset, achieving **88.3% genuine-user recognition** and a **0% false acceptance rate for unknown individuals** at the existing production distance threshold of 0.50. Supabase (PostgreSQL) manages student and teacher records, subjects, enrollments, and attendance data.
+InteliAIattendance is an AI-powered attendance management application built with Streamlit. It provides dedicated teacher and student portals, using face recognition on classroom photos and voice recognition on audio recordings to automate attendance tracking. The application uses facial and voice embeddings for biometric identification, with a Linear SVC classifier for face recognition and cosine similarity for voice recognition. The face recognition pipeline was independently evaluated using the Labeled Faces in the Wild (LFW) dataset, achieving **93.3% genuine-user recognition** and a **18% false acceptance rate for unknown individuals** at the existing production distance threshold of 0.50. Supabase (PostgreSQL) manages student and teacher records, subjects, enrollments, and attendance data.
 
 Containerized the Flask backend and Streamlit frontend as separate Docker services; optimized the Streamlit image using CPU-only PyTorch and dependency optimization, reducing image size from 10.5 GB to 4.12 GB (60.8%).
 
@@ -39,9 +39,9 @@ The face-recognition pipeline was independently evaluated using the Labeled Face
 
 | Metric | Result |
 |---|---:|
-| Genuine-user recognition | 53/60 (88.3%) |
-| False rejection rate | 11.67% |
-| Unknown-person false acceptance rate | 4/50 (8%) |
+| Genuine-user recognition | 56/60 (93.33%) |
+| False rejection rate | 6.67% |
+| Unknown-person false acceptance rate | 9/50 (18%) |
 
 **Final-test results at the distance threshold of 0.60:**
 
