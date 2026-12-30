@@ -35,13 +35,13 @@ The application consists of two separate services:
 
 The face-recognition pipeline was independently evaluated using the Labeled Faces in the Wild (LFW) dataset.
 
-**Final-test results at the existing production distance threshold of 0.50:**
+**Final-test results at the tuned distance threshold of 0.55:**
 
 | Metric | Result |
 |---|---:|
 | Genuine-user recognition | 53/60 (88.3%) |
 | False rejection rate | 11.67% |
-| Unknown-person false acceptance rate | 0/50 (0%) |
+| Unknown-person false acceptance rate | 4/50 (8%) |
 
 **Final-test results at the distance threshold of 0.60:**
 
